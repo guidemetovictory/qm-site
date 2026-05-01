@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>QM — Strategic Diagnostic</title>
+  <meta name="robots" content="noindex, nofollow" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Mono:wght@300;400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ░░ LAYER 0 — Background: grain + gradient mesh ░░ -->
+  <div id="scene-bg" aria-hidden="true">
+    <canvas id="grain-canvas"></canvas>
+    <div class="mesh-gradient"></div>
+  </div>
+
+  <!-- ░░ LAYER 1 — Fragments: parallax geometry ░░ -->
+  <div id="scene-fragments" aria-hidden="true">
+    <!-- injected by JS: buildFragments() -->
+  </div>
+
+  <!-- ░░ LAYER 2 — Funnel: BANT card + scroll sections ░░ -->
+  <div id="scene-funnel">
+
+    <!-- sticky funnel anchor -->
+    <section id="funnel-section">
+      <div id="app"></div>
+    </section>
+
+    <!-- scroll-reveal competency section -->
+    <section id="competency-section" aria-label="Kompetence">
+      <div class="competency-inner">
+        <p class="comp-eyebrow">Ukázka práce</p>
+        <h2 class="comp-heading">Výsledky,<br><em>které hovoří</em></h2>
+        <div class="comp-stats">
+          <div class="stat-item">
+            <span class="stat-num">48</span>
+            <span class="stat-label">Projektů</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num">3.2×</span>
+            <span class="stat-label">Průměrný ROAS</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num">94%</span>
+            <span class="stat-label">Retence klientů</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num">7</span>
+            <span class="stat-label">Let praxe</span>
+          </div>
+        </div>
+        <button id="return-btn" class="return-magnet" aria-label="Zpět k diagnostice">
+          <span class="return-pulse"></span>
+          <span class="return-text">Pokračovat v diagnostice</span>
+          <span class="return-arrow">↑</span>
+        </button>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- ░░ LAYER 3 — Medallion: architect profile (hidden until Authority Q) ░░ -->
+  <div id="scene-medallion" aria-hidden="true">
+    <div class="medallion-ring"></div>
+    <div class="medallion-avatar">
+      <div class="avatar-initials">MK</div>
+    </div>
+    <div class="medallion-label">
+      <span class="med-name">Marek Krejčí</span>
+      <span class="med-role">Digital Architect</span>
+    </div>
+    <div class="medallion-orbit">
+      <div class="orbit-dot d1"></div>
+      <div class="orbit-dot d2"></div>
+      <div class="orbit-dot d3"></div>
+    </div>
+  </div>
+
+  <!-- ░░ LAYER 4 — Overlay: cursor + flash (injected by JS) ░░ -->
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
